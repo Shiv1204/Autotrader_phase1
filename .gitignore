@@ -1,6 +1,9 @@
 # Node dependencies
 frontend/node_modules/
 
+# Next build artifacts
+frontend/.next/
+
 # Python cache and env
 __pycache__/
 *.py[cod]
